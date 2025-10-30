@@ -1,0 +1,54 @@
+{
+  "name": "spacetime-gravity-simulation",
+  "version": "1.0.0",
+  "description": "Interactive 3D gravity simulation using WebGL, React, and real physics calculations",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "^0.344.0",
+    "clsx": "^2.1.0",
+    "tailwind-merge": "^2.2.1",
+    "class-variance-authority": "^0.7.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.4.3",
+    "vite": "^5.2.0",
+    "tailwindcss": "^4.0.0",
+    "autoprefixer": "^10.4.18",
+    "postcss": "^8.4.35"
+  },
+  "keywords": [
+    "gravity",
+    "physics",
+    "simulation",
+    "webgl",
+    "react",
+    "orbital-mechanics",
+    "n-body",
+    "education",
+    "visualization",
+    "3d",
+    "kepler",
+    "newton"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/spacetime-gravity-simulation.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/spacetime-gravity-simulation/issues"
+  },
+  "homepage": "https://github.com/yourusername/spacetime-gravity-simulation#readme"
+}
