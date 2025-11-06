@@ -48,7 +48,7 @@ You can:
 - Collision detection with momentum conservation
 - WebGL-accelerated rendering at 60 FPS
 
-### 🎨 Light & Dark Modes
+### Light & Dark Modes
 
 <p align="center">
   <img src="./images/image1.png" alt="Light Mode - Solar System with gravitational field visualization" width="49%">
